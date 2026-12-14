@@ -121,7 +121,7 @@ def tela_impressao(tema, lista_ra):
 
     # Carrega apenas a base necessaria para o tema escolhido
     arquivo = "domicilios.csv" if tema in [1, 2] else "moradores.csv"
-    df = pd.read_csv(arquivo, sep=";", encoding="utf-8-sig", low_memory=False)
+    df = pd.read_csv(arquivo, sep=";")
 
     nomes_ra = []
     valores = []
