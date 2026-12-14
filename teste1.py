@@ -61,7 +61,7 @@ def tela_inicial(tema, lista_ra):
 
 def tela_tema(tema_atual):
     while True: # a condicional e simples, o sistema roda ate voce pressionar para sair da tela de selecao
-        print("=== SELECAO DE TEMA ===")
+        print("---------------- SELECAO DE TEMA ----------------")
         print("0. Voltar")
         for num, nome in TEMAS.items(): # Faz a impressao de cada opcao sem ter que escrever mais coddigo
             print(f"{num}. {nome}")
@@ -81,7 +81,7 @@ def tela_tema(tema_atual):
 
 def tela_RA(lista_ra):
     while True: # a condicional e simples, o sistema roda ate voce pressionar para sair da tela de selecao
-        print("=== SELECAO DE REGIOES ADMINISTRATIVAS (2 a 3 RAs) ===")
+        print("---------------- SELECAO DE REGIOES ADMINISTRATIVAS (2 a 3 RAs) ----------------")
         print(f"Selecionadas ({len(lista_ra)}/3): {texto_ras_selecionadas(lista_ra)}\n")
                             # tamanho do vetor (lista)         # imprime as RAs da lista, se a lista estiver vazia
                                                                # imprime "nenhum"
